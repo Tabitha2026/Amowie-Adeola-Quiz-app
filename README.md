@@ -4,12 +4,11 @@ A simple, responsive quiz app built with HTML, CSS, and JavaScript. It asks a se
 
 ## Features
 
-- Five multiple-choice questions
+- Multiple-choice questions
 - Questions on Nigeria, web development, and computer knowledge
 - Live progress and score display
 - Green highlighting for the correct answer and red highlighting for a wrong answer
 - Final score summary
-- Restart button to play the quiz again
 - Responsive layout that works on desktop and mobile screens
 
 ## Technologies Used
@@ -40,15 +39,3 @@ No packages or build tools are required.
 4. A wrong selected answer is highlighted in red.
 5. Select **Next Question** or **Finish Quiz** to continue.
 6. View your final score and select **Restart Quiz** to play again.
-
-## Customization
-
-To change or add quiz questions, edit the `questions` array in `script.js`. Each question should include:
-
-```javascript
-{
-    question: "Your question?",
-    options: ["Option 1", "Option 2", "Option 3", "Option 4"],
-    answer: "Correct option"
-}
-```
